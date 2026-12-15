@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4a090d">
+<meta name="description" content="VN Launcher — cộng đồng Minecraft Việt Nam. Tải launcher, theo dõi cập nhật và tham gia Discord chính thức.">
+<meta name="keywords" content="VN Launcher, Minecraft Việt Nam, launcher Minecraft, Discord VN Launcher">
+<title>VN Launcher — Tự hào Minecraft Việt</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&family=Cinzel:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#f6d77a;--gold2:#fff4c8;--red:#7b1119;--ink:#16080a;--paper:#fff8e8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#16080a;color:var(--paper);font-family:"Be Vietnam Pro",sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(13,9,17,.78),rgba(28,8,10,.43) 58%,rgba(16,7,8,.45)),linear-gradient(0deg,rgba(10,4,5,.9),transparent 65%),url("assets/vietnam-flag-background.webp") center 42%/cover no-repeat;transform:scale(1.02)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 54% 40%,transparent 5%,rgba(0,0,0,.12) 54%,rgba(0,0,0,.62) 100%)}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 44px));margin:auto}
+header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #f6d77a36}
+.brand{display:flex;align-items:center;gap:13px}.emblem{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font:900 21px Cinzel,serif;color:#3c1609;background:linear-gradient(145deg,#fff6cf,#e4b44e 48%,#9c551c);border:1px solid #fff1b4;box-shadow:0 0 28px #e6ad4d55,inset 0 1px 3px white}
+.brand-name{font:900 19px Cinzel,serif;letter-spacing:2px}.brand-sub{display:block;color:#f0d18b;font-size:9px;letter-spacing:3px;margin-top:4px}
+nav{display:flex;align-items:center;gap:28px}nav a{font-size:12px;font-weight:700;color:#fff0d0;transition:.2s}nav a:hover{color:#fff}nav .nav-discord{border:1px solid #f4d58a88;padding:11px 17px;border-radius:999px;background:#250d0dbb}
+.hero{min-height:670px;display:flex;align-items:center;padding:70px 0 80px}.hero-content{max-width:760px}
+.kicker{display:inline-flex;align-items:center;gap:10px;padding:10px 15px;border:1px solid #f5d88a66;border-radius:999px;background:#210d0c88;backdrop-filter:blur(8px);font-size:10px;letter-spacing:2.6px;font-weight:800;color:#ffe8a8}
+.kicker:before{content:"";width:7px;height:7px;background:#ffe18b;border-radius:50%;box-shadow:0 0 13px #ffd46c}
+h1{font:900 clamp(54px,9vw,104px)/.98 Cinzel,serif;letter-spacing:1px;text-transform:uppercase;margin:25px 0 12px;background:linear-gradient(180deg,#fffde7,#f5d77d 32%,#bd762b 63%,#fff0b2 78%,#9b501b);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 8px 18px #000b)}
+.tagline{font:700 clamp(13px,2vw,18px) Cinzel,serif;letter-spacing:clamp(3px,1vw,9px);color:#fff1c8;text-shadow:0 2px 15px #210909}
+.rule{height:2px;width:125px;margin:27px 0;background:linear-gradient(90deg,#fff0ae,#bd7828,transparent)}
+.lead{max-width:650px;font-size:15px;line-height:1.95;color:#fff8e9;text-shadow:0 2px 12px #000c}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}.btn{min-height:56px;padding:0 25px;display:inline-flex;align-items:center;justify-content:center;gap:11px;border-radius:9px;font-size:12px;font-weight:900;letter-spacing:1.3px;transition:.22s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-4px);filter:brightness(1.08)}.primary{color:#351708;border:1px solid #fff0b0;background:linear-gradient(115deg,#fff5c9,#e4b24c 40%,#b96f25 72%,#ffe7a2);box-shadow:0 9px 30px #d58a324d,inset 0 1px white}.secondary{color:#fff0c9;border:1px solid #f4d58a99;background:#210d0dbb;backdrop-filter:blur(8px)}
+.small-note{margin-top:22px;font-size:10px;letter-spacing:1.5px;color:#f4dfb6b8}.small-note strong{color:#ffe7a4}
+.section{padding:70px 0;border-top:1px solid #f6d77a30;background:linear-gradient(180deg,#19090bd9,#13080beF)}
+.section-head{text-align:center;max-width:720px;margin:0 auto 35px}.overline{color:#eac779;font-size:10px;font-weight:900;letter-spacing:3px}.section h2{font:800 clamp(27px,4vw,42px) Cinzel,serif;color:#ffedbb;margin:12px 0}.section-head p{font-size:13px;line-height:1.8;color:#e8d9c4}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:25px;border:1px solid #e9c87542;border-radius:15px;background:linear-gradient(145deg,#351316d9,#1b0b0de8);box-shadow:inset 0 1px #fff2c01a,0 15px 40px #0003}.card-icon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#ffe8a5,#b87529);color:#351708;font-size:20px}.card h3{font:700 16px Cinzel,serif;color:#ffebbd;margin:18px 0 9px}.card p{font-size:12px;line-height:1.8;color:#e8d9c8;margin:0}
+.community{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:32px;border:1px solid #f1d18a66;border-radius:18px;background:linear-gradient(120deg,#4a1018e8,#1d0b0de8);box-shadow:0 20px 60px #0005}.community h2{margin:0 0 10px;font:800 27px Cinzel,serif;color:#ffedbd}.community p{margin:0;max-width:650px;font-size:13px;line-height:1.8;color:#f1dfc7}
+footer{padding:24px 0 30px;border-top:1px solid #f6d77a30;background:#100709;color:#d9c6a7;font-size:10px;letter-spacing:1px}.footer-inner{display:flex;justify-content:space-between;gap:18px}.footer-inner a{color:#f6d77a}
+@media(max-width:760px){.container{width:calc(100% - 32px)}header{height:76px}nav{gap:12px}nav a:not(.nav-discord){display:none}.brand-name{font-size:15px}.emblem{width:42px;height:42px}.hero{min-height:610px;padding:65px 0}.lead{font-size:13px}.btn{width:100%}.cards{grid-template-columns:1fr}.community{align-items:flex-start;flex-direction:column;padding:24px}.footer-inner{flex-direction:column}body:before{background-position:43% center}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<a class="brand" href="#" aria-label="VN Launcher trang chủ"><span class="emblem">VN</span><span><span class="brand-name">VN LAUNCHER</span><span class="brand-sub">MINECRAFT • VIETNAM</span></span></a>
+<nav><a href="#gioi-thieu">GIỚI THIỆU</a><a href="https://github.com/tducn94-netizen/VN-luancher" target="_blank" rel="noopener">GITHUB</a><a class="nav-discord" href="https://discord.gg/dMuX4fgCFm" target="_blank" rel="noopener">DISCORD ↗</a></nav>
+</header>
+<main class="hero" id="gioi-thieu"><div class="hero-content">
+<div class="kicker">TỰ HÀO CỘNG ĐỒNG MINECRAFT VIỆT NAM</div>
+<h1>VN Launcher</h1>
+<div class="tagline">KẾT NỐI ĐAM MÊ · KHỞI ĐẦU HÀNH TRÌNH</div><div class="rule"></div>
+<p class="lead">Chào mừng bạn đến với <strong>VN Launcher</strong> — dự án launcher Minecraft hướng đến cộng đồng game thủ Việt. Một nơi để khám phá, trải nghiệm và kết nối cùng những người chung niềm đam mê Minecraft. Theo dõi các bản cập nhật mới nhất và đồng hành cùng dự án trên chặng đường phát triển.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/tducn94-netizen/VN-luancher/releases/latest" target="_blank" rel="noopener">⇩ &nbsp; TẢI VN LAUNCHER</a>
+<a class="btn secondary" href="https://discord.gg/dMuX4fgCFm" target="_blank" rel="noopener">☁ &nbsp; THAM GIA DISCORD</a>
+</div>
+<div class="small-note">DỰ ÁN DÀNH CHO <strong>GAME THỦ VIỆT NAM</strong> · OFFICIAL COMMUNITY</div>
+</div></main>
+</div>
+<section class="section"><div class="container">
+<div class="section-head"><div class="overline">KHÁM PHÁ VN LAUNCHER</div><h2>Một cộng đồng — Chung đam mê</h2><p>VN Launcher không chỉ là một dự án launcher. Đây còn là điểm kết nối để người chơi cập nhật thông tin, chia sẻ trải nghiệm và cùng đóng góp cho cộng đồng Minecraft Việt Nam.</p></div>
+<div class="cards">
+<article class="card"><div class="card-icon">⚔</div><h3>TRẢI NGHIỆM MINECRAFT</h3><p>Khám phá dự án VN Launcher và theo dõi những cải tiến, tính năng được cập nhật qua từng phiên bản.</p></article>
+<article class="card"><div class="card-icon">✦</div><h3>CẬP NHẬT MỚI NHẤT</h3><p>Theo dõi GitHub Releases để xem thông tin phiên bản và tải bộ cài mới nhất từ nguồn phát hành chính thức.</p></article>
+<article class="card"><div class="card-icon">♛</div><h3>KẾT NỐI CỘNG ĐỒNG</h3><p>Tham gia Discord để trò chuyện, gửi phản hồi, báo lỗi và kết nối với những người chơi khác.</p></article>
+</div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="container"><div class="community"><div><h2>ĐỒNG HÀNH CÙNG VN LAUNCHER</h2><p>Tham gia máy chủ Discord chính thức để nhận thông báo, trao đổi cùng cộng đồng và gửi phản hồi giúp dự án ngày càng hoàn thiện.</p></div><a class="btn primary" href="https://discord.gg/dMuX4fgCFm" target="_blank" rel="noopener">THAM GIA DISCORD ↗</a></div></div></section>
+<footer><div class="container footer-inner"><span>© 2026 VN LAUNCHER. ALL RIGHTS RESERVED.</span><span><a href="https://github.com/tducn94-netizen/VN-luancher" target="_blank" rel="noopener">GITHUB</a>　·　<a href="https://discord.gg/dMuX4fgCFm" target="_blank" rel="noopener">DISCORD COMMUNITY</a></span></div></footer>
+</body></html>
