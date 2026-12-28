@@ -6,9 +6,9 @@ Bộ mã nguồn tĩnh hoàn toàn bằng tiếng Việt dành cho **VN luancher
 - `index.html` — Trang chủ & trang FAQ hướng dẫn đầy đủ
 - `style.css` — Giao diện tối nhám xanh lá Minecraft, tương thích máy tính & điện thoại
 - `script.js` — Chuyển đổi mượt giữa **Trang chủ** / **FAQ**, menu di động và mục lục cuộn
-- `assets/vn-logo.png` — Logo VN luancher
-- `assets/mc-pagoda-bg.png` — Ảnh nền chùa Minecraft
-- `assets/tduc-dev.png` — Ảnh đại diện Tduc.exe
+- `vn-logo.png` — Logo VN luancher
+- `mc-pagoda-bg.png` — Ảnh nền chùa Minecraft
+- `tduc-dev.png` — Ảnh đại diện Tduc.exe
 
 ## Liên kết đã gắn sẵn
 - **Tải xuống (MediaFire):** https://www.mediafire.com/file/r29omy13wdxm1d7/VN+luancher+Setup+1.21.13.exe/file
@@ -18,7 +18,7 @@ Bộ mã nguồn tĩnh hoàn toàn bằng tiếng Việt dành cho **VN luancher
 ## Cách bật GitHub Pages (chỉ 2 phút)
 1. Giải nén tệp ZIP này ra máy tính.
 2. Mở kho lưu trữ GitHub: https://github.com/tducn94-netizen/VN-luancher
-3. Nhấn **Add file → Upload files**, kéo thả toàn bộ tệp (`index.html`, `style.css`, `script.js`, `README.md`) và thư mục `assets/` lên nhánh `main`, sau đó nhấn **Commit changes**.
+3. Nhấn **Add file → Upload files**, kéo thả toàn bộ tệp (`index.html`, `style.css`, `script.js`, `README.md`) và thư mục `` lên nhánh `main`, sau đó nhấn **Commit changes**.
 4. Vào **Settings → Pages**.
 5. Ở mục **Build and deployment**, chọn:
    - Source: `Deploy from a branch`
